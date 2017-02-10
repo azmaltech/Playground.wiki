@@ -1,0 +1,30 @@
+
+struct AsianStudent {
+	
+	var gpa : Double {
+		
+		// willSet prints before and carry newValue
+		willSet{
+			print("New gpa for you is : \(newValue)")
+			
+		}
+		// didSet prints after willSet and carry oldValue
+		 didSet {
+			 print("Old gpa for you is : \(oldValue)")
+		 }
+	} 
+	
+
+}
+
+var bob = AsianStudent(gpa: 1.1) 
+bob.gpa = 2.2
+
+print("\n \n \n \n")
+
+// it prints both value with each time chance value
+bob.gpa = 2.1
+
+
+ 
+ 
