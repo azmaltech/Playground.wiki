@@ -1,3 +1,4 @@
+
 struct Azmal { 
 	var a = 1
 	var b = 5
@@ -8,5 +9,6 @@ struct Azmal {
 }
 
 // no need to init for struck
+
 var azmalObject = Azmal(a: 5, b: 4, c: 2)
 print("total number is \(azmalObject.abc)")
