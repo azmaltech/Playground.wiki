@@ -1,0 +1,10 @@
+import UIKit
+// unsing AnyObject
+var someObject : AnyObject
+
+someObject = "welcome to AzmalTech, i am Mohd Azmal with you here"
+// someObject = 55555 // uncoment this line
+if someObject is String {
+ let myMessage = someObject.componentsSeparatedByString(" ")
+}
+
