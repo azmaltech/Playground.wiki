@@ -1,0 +1,17 @@
+// while loop
+
+var integer = 10
+
+while integer < 20 {
+ print(integer)
+ integer += 1
+}
+
+
+// repeat loop
+
+var integer2 = 10
+repeat{
+ print(integer2)
+ integer2 = integer2 + 5
+} while(integer2 < 100)
