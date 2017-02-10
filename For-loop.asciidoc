@@ -1,0 +1,25 @@
+// "range operator"
+
+var multiplication = 1
+for number in 1...5{
+ multiplication *= number
+ print(multiplication)
+}
+print("the total Multiplication result is \(multiplication)")
+
+var add = 0
+for number2 in 1...5{                      // "..." closed range operator
+ add *= number2
+ print(add)
+}
+print("the Total addision result is \(add)")
+
+var myVariable = 10
+for number3 in 1...myVariable{
+ print(number3)
+}
+
+var myArray = [5,6,3,2,4,9]
+for index in 1..<myArray.count{          //"..<" half-open range operator
+ print(index)
+}
