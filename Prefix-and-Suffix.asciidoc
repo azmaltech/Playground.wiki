@@ -1,0 +1,31 @@
+// Prefix prints beginning word and Suffix print ending word from string
+var str = "welcome to AzmalTech"
+
+if str.hasPrefix("welcome") { // true
+ print("Prefix exists")
+}
+// .hasPrefix and .hasSuffix are used for a String printing
+
+if str.hasSuffix("AzmalTech") { // true
+ print("Suffix exists")
+}
+
+// prefix and suffix of characters
+let prefix = String(str.characters.prefix(3))
+print(prefix)
+let suffix = String(str.characters.suffix(4)) 
+print(suffix)
+
+
+// prefix and suffix in switch
+let myMovie = "usa makes a lot of movie on base of truth history"
+switch myMovie {
+case "india","bangla","nepali":
+ print("them movie is not to reality")
+case "malaysia":
+ print("mostly movie is about ghost story.")
+case let myVariable2 where myVariable2.hasPrefix("usa"):
+ print("Hollywood is usa, and \(myVariable2)")
+default:
+ print("sorry, this is invalid opinion.")
+}
