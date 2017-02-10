@@ -1,0 +1,54 @@
+// in swift all variables are declared by using var.
+
+var name : String = "AzmalTech" // Type inferred as String
+
+var age : Int = 12 // Type inferred as Int
+
+var gpa : Double = 4.2 // Type inferred as Double
+
+var isActive : Bool = true // Type inferred as String
+
+print("The student name is \" \(name)\", he is \(age) years old and \(gpa) number got in her exam")
+
+if isActive == true {
+ print("it is true")
+} else {
+ print("sorry, it is not true")
+}
+
+
+// we can write those more shortly.
+
+var name2 = "AzmalTech" // Type inferred as String
+
+var age2 = 12 // Type inferred as Int
+
+var gpa2 = 4.2 // Type inferred as Double
+
+var isActive2 = true // Type inferred as String
+
+print("The student name is \" \(name)\", he is \(age) years old and \(gpa) number got in her exam")
+
+if isActive2 != true {
+ print("it is true")
+} else {
+ print("sorry, it is not true")
+}
+
+
+
+// this way also can write
+
+var name3 : String
+name = "welcome to AzmalTech"
+
+var age3 : Int
+age = 24
+
+var gpa3 : Double
+gpa = 2.3
+
+var isActive3 : Bool
+isActive3 = true
+
+print("The student name is \" \(name)\", he is \(age) years old and \(gpa) number got in her exam")
