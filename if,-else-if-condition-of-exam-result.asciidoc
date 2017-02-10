@@ -1,0 +1,46 @@
+//: Playground - noun: a place where people can play
+
+//check if, else if condition of exam result
+
+print("80 - 100 for A+")
+print("70 - 79 for A-")
+print("60 - 69 for A")
+print("50 - 59 for B")
+print("40 - 49 for C")
+print("33 - 39 for D")
+print("0 - 32 for F")
+
+var result = 85 // change the result's value to enjoy more
+
+ // "if condition" prints when it is true
+if result > 100 || result < 0 {
+ print(" \(result) is invalid number")
+}
+ // "else if condition" prints when "if condition" is false
+else if result >= 80 {
+ print("you got \(result). congratulation, it is A+ ")
+}
+
+else if result >= 70 {
+ print("you got \(result). it is A- grade ")
+}
+ 
+else if result >= 60 {
+ print("you got \(result).it is A grade ")
+}
+
+else if result >= 50 {
+ print("you got \(result).it is B grade ")
+}
+
+else if result >= 40 {
+ print("you got \(result).it is C grade ")
+}
+
+else if result >= 33 {
+ print("you got \(result). so you are pass, but it D grade")
+}
+
+else if result >= 0 {
+ print("you got \(result). it is failed, try to study hard again")
+}
