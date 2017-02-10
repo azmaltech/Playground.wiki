@@ -1,0 +1,29 @@
+// swift function
+
+func myFuntion(){
+ print("hello, AzmalTech")
+}
+myFuntion()
+
+// return type funtion
+func myFuntion2() -> String{
+ return "welcome to AzmalTech"
+}
+print(myFuntion2())
+print("we got from \"return\" type is \" \(myFuntion2()) \" ")
+
+
+// funtion with paramiter
+func myFuntion3(name : String,age : Int, gpa : Double){
+ print("the student Name = \(name). Age = \(age) and Gpa = \(gpa)")
+}
+myFuntion3("Taylor Swift", age: 26, gpa: 5.3)
+
+
+// funtion with multiple return type
+func myFuntion4() -> (name : String, age : Int, averageGole : Double){
+ return ("KAKA", 30, 0.53)
+}
+var player = myFuntion4()
+
+print("the player name \(player.name). his age is \(player.age) and Average gole are \(player.averageGole)")
