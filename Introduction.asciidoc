@@ -1,0 +1,50 @@
+ 
+Swift is a programming language in apple-world for macOS, iOS, watchOS and tvOS. before you start this course you must have to be some experience about computer programming. i am Mohammad Azmal Hossain welcome to this swift course here.
+ 
+The first step you will find information about the how to practise the Swift programming language without apple products. next you do not need to download and install the compiler and other required components to Writing Swift code, there are many swift code writing website, most of them is free.
+IBM Swift Sandbox
+Try Swift in the Browser | RunSwift
+Run Swift code online - Swift Playground | iSwift
+Compile Swift Online
+JDoodle - free Online Compiler for Swift
+Run swift with paiza.io.com
+ 
+you want to print “Hello, world!” on the screen. any programming language , this can be done in a single line, swift also is not exception:
+ 
+print("Hello world!")
+
+ 
+// double forward-slash work to avoid, if you use "//" it avoid to excute code
+
+\n for newline
+
+ 
+var for variable and let for constant, var can change value but let can't
+
+ 
+var myVariable = 42
+
+myVariable = 50
+
+ // not need semicolon in swift, but it need to multiple parts in a line
+
+print(myVariable)
+
+ 
+let myConstant = 42
+
+print(myConstant)
+
+
+// look to a small code 
+
+
+var name = "Taylor Swift"
+var age = 26
+var gpa = 4.2
+
+print("The student name is \" \(name)\", she is \(age) years old and \(gpa) number got in her exam")
+
+ 
+ 
+Thank you to visit my blog, i am really feeling too much fun to share my knowledge here. if you have any Question please comment me. i try to reply as soon as possible.
