@@ -1,0 +1,59 @@
+//: Playground - Arrays
+
+import UIKit
+var array = [2,5,6,2,5,9,11,13]
+print(array[1])
+// .count for number of items
+print(array.count)
+
+if array.isEmpty {
+ print("there are nothing of array")
+} else{
+ print("sometime has of array")
+}
+
+
+var array2 : [String]
+array2 = ["china","india","nepal"]
+print(array2[2])
+
+print(array2)
+
+//adding to the end of an array
+array2 += ["bangladesh"]
+array2.append("Malaysia")
+
+// insert at specific position
+array2 [0] = "Australia"
+array2.insert("America", atIndex: 0)
+
+// removing items
+array2.removeAtIndex(2)
+array2.removeLast()
+array2.removeFirst()
+
+
+print(array2)
+
+for state in array2{
+ print(state)
+} 
+// sort Array
+var array3 = [5, 1, -6, 7, 2,4,3]
+var sorting = array3.sort()
+print(sorting)
+
+//  enumerate function with array
+var aray = [8.0,12.0,16.0,19.0]
+for (index, value) in aray.enumerate(){
+aray[index] = value / 2
+}
+print(aray)
+
+// another enumerate function with array
+
+var array = [4,5,8,9,12]
+for (_ , number) in array.enumerate(){  //"_" for empty index, you can write also "index"
+ var increase = number + 2
+ print(increase)
+}
