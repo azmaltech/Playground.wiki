@@ -1,0 +1,66 @@
+import UIKit
+// a simple class
+class State{
+ var region = " "
+ var population = 0
+ var gdp = 0.0
+ func stateInfo(){
+ print("the State Name is \(region),here has more than \(population) milion people and in recent year they earn \(gdp)% GDP")
+ }
+}
+var un = State()
+un.region = "Malaysia"
+un.population = 31
+un.gdp = 8.6
+un.stateInfo()
+
+// A class with init
+class Player{
+ var playerName : String
+ var teamName : String
+ var playMatch : Int
+ var averageGole : Double
+ func playerInfo(){
+ print("\(playerName) played \(playMatch) match for \(teamName), and his average gole is \(averageGole)%")
+ }
+ init(){
+ playerName = " "
+ teamName = " "
+ playMatch = 0
+ averageGole = 0.0
+ }
+}
+var team = Player()
+team.playerName = "Maradona"
+team.teamName = "Argentina Nation Team"
+team.playMatch = 68
+team.averageGole = 0.79
+
+team.playerInfo()
+
+// return type paramiter class
+class Student {
+ var name : String
+ var gpa : Double
+ var age : Int
+ func studentInfo() -> (name : String, gpa : Double, age : Int ){
+ return (name, gpa, age)
+ }
+ init(){ // here init for class initialization
+ name = " "
+ gpa = 3.1
+ age = 26
+ 
+ }
+ init(name2 : String, gpa2 : Double, age2 : Int){
+ 
+ self.name = name2 //this init for paramiter initialization
+ self.gpa = gpa2
+ self.age = age2
+ 
+ }
+ 
+}
+
+var pk = Student(name2 : "Mohammad Azmal", gpa2 : 3.25, age2 : 32) // write self variables
+print("the student name is \(pk.name), Gpa = \(pk.gpa) and Age = \(pk.age)") // write return type variables
