@@ -1,0 +1,103 @@
+// Optional handles the absence of a value. Optionals say either "there is a value" or "there isn't a value at all".
+var temperature : Int?
+print("Today temperature is \(temperature)")
+//prints "Today temperature is nil"
+
+// optional with dictionary
+var myDictionary = ["cn":"China","uk":"England","bd":"Bangladesh"]
+if var state = myDictionary ["bd"]{
+ print(state)
+}else{
+ print("it is nill, because bd not found")
+}
+prints "Bangladesh"
+
+/*
+ If you defined a variable as optional, to get the value from this variable, you have to unwrap it.
+ This just means putting an exclamation mark at the end of the variable.
+*/
+var temperature2 : Double?
+temperature2 = 14.5
+print("yesterday temperature was \(temperature2!)")
+// prints "yesterday temperature was 14.5"
+
+// optional with if and else
+var myVariable : String?
+if myVariable != nil {
+ print(myVariable)
+}else{
+ print("the optional is nil")
+}
+// prints "the optional is nil"
+
+/*
+ You can declare optional variables using exclamation mark instead of a question mark.
+ Such optional variables will unwrap automatically and 
+ you do not need to use any further exclamation mark at the end of the variable to get the assigned value.
+*/
+var myBlog : String!
+myBlog = "hello, AzmalTech"
+
+if myBlog != nil{
+ print(myBlog)
+}else{
+ print("sorry, this is nil")
+}
+prints "hello, AzmalTech"
+
+// Optional multiple way
+let optionalName : String? = "Azmal Tech" //do String to nil to enjoy the change
+ // let optionalName : String? = nil
+var greeting = "hello"
+if let name = optionalName{
+ greeting = "Welcome to \(name)"
+}else{
+ greeting = "sorry, we got nothing to print because this is nil"
+}
+print(greeting)
+
+let nickName : String? = nil
+let fullName : String = "Mohd Azmal"
+let informalGreeting = "hi \(nickName ?? fullName)"
+print(informalGreeting)
+
+let nickName2 : String? = nil
+let fullName2 : String? = "Nazmul Hasan"
+let informalGreeting2 = "hi \(nickName2 ?? fullName2!)"
+     //?? is used someValue or someOptional to add with nil
+print(informalGreeting2)
+
+
+var myVariable : Int?
+if myVariable == nil{
+ print("this is nil ")
+}else{
+ print("this not nil we have variable ")
+}
+
+var myVariable2 : String?
+myVariable2 = "AzmalTech"
+if myVariable2 != nil{
+ print("this is not nil, we got \(myVariable2) as value ")
+}else{
+ print("this is nil.")
+}
+
+// dictionary Optionals
+var dic = ["uk":"England","cn":"China","bd":"Bangladesh"]
+var state = dic["hk"]
+if state != nil {
+print("this is \(state)")
+}else{
+ print("this is nil, so found nothing ")
+}
+
+// dictionary optionals shortly
+var color = ["b":"black","c":"cyan","g":"green"]
+if var findColor = color["c"]{
+ print("\(findColor) is my best color")
+}else{
+ print("oh! my best color not found here")
+}
+
+// more on https://gist.github.com/azmaltech/72168290e885017417b187e0e7ab096d
