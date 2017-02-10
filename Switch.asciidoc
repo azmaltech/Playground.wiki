@@ -1,0 +1,45 @@
+// "switch" is used instead of muttiple "if" conditions
+
+print("Click \"A\" for air ticket book, \"B\" for hotel booking and \"C for house rental")
+
+// in Swift no need parenthesis and semiclone.
+
+var click = "B" // change the string value to getting more fun
+ switch click.lowercaseString{
+ case "a" :
+ print("you chose to air ticket book")
+
+case "b":
+ print("hotel booking you chose")
+
+case "c":
+ print("house rental you chose")
+
+default :
+ print("it is invalid charector")
+
+break
+ }
+ // this type we do it with number
+
+print("Anyone are welcome here whose age is between 18 and 40")
+
+var age = 70 // change the value of age to enjoy the switch
+
+switch age{
+ case 0...17:
+ print("your age is not welcome to here")
+
+case 18...40:
+ print("your age is perfect. welcome to here")
+
+case 41...60:
+ print("it is just for young people")
+
+case 61...100:
+ print("sorry sir, you are too old of here")
+
+default:
+ print("you entered a invalid age")
+ break
+ }
