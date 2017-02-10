@@ -1,0 +1,97 @@
+/* String is one of most powerful data type in programming languages.the string is almost close to C language in swift. A string is a series of characters, such as "hello, world" or "Apple". In Swift strings are represented by String as data type. The contents of a String can be accessed in various ways, including as a collection of Character values. */
+
+// variable String :
+var someString2 = "i love Taylor Swift"
+someString2 = "sorry!, i just love her songs"
+print(someString2)
+
+// constant String :
+let someString = "Mostly powerful leaders like war"
+print(someString)
+
+// an empty String value:
+var emptyString = "" // empty string literal
+var anotherEmptyString = String() // initializer syntax
+
+//it is not empty string,here has space value
+var emptyString2 = " "
+
+//String value is empty or not,check it Boolean isEmpty property:
+if emptyString.isEmpty {
+print("this is Empty String")
+}else{
+print("it is not Empty String")
+}
+// string concatenate
+var someString3 = "Azmal"
+someString3 += " Tech"
+print(someString3)
+// variableString is now "Azmal Tech"
+//can access the individual Character values from a String
+for individual in someString3.characters {
+print(individual)
+}
+
+// character Array convert to string
+let blogCharacters: [Character] = ["A", "z", "m", "a","l"," ","t","e","c","h"]
+let blogString = String(blogCharacters)
+print(blogString)
+// prints " Azmal Tech"
+
+let catCharacters: [Character] = ["C", "a", "t", "!", "🐱"]
+let catString = String(catCharacters)
+print(catString)
+// Prints "Cat!🐱"
+
+/* String values can be added together (or concatenated) with the addition operator (+) to create a new Stringvalue: */
+let string1 = "Mohd"
+let string2 = " Azmal"
+var string3 = string1 + string2
+print("\"\(string3)\" created AzmalTech Blog")
+//string3 now equal to ""Mohd Azmal" created AzmalTech Blog"
+
+/*
+You can also append a String value to an existing String variable with the addition assignment operator (+=):
+*/
+var string4 = "Welcome to "
+var string21 = "Azmal Tech"
+string4 += string21
+print(string4)
+// string4 now equals "welcome to AzmalTech"
+// You can append a Character value to a String variable with the String type’s append() method:
+let exclamationMark : Character = "!"
+string4.append(exclamationMark)
+print(string4)
+// string4 now equals "welcome to AzmalTech!"
+
+let multiplier = 3
+let message = "\(multiplier) times to 2.5 is \(Double(multiplier) * 2.5)"
+// message is "3 times 2.5 is 7.5"
+print(message)
+
+let wiseWords = "\"Float like a butterfly, sting like a bee.\" - Muhammad Ali"
+print(wiseWords)
+/* now will be printed "Float like a butterfly, sting like a bee." - Muhammad Ali
+*/
+
+let dollarSign = "\u{24}" // $, Unicode scalar U+0024
+let blackHeart = "\u{2665}" // ♥, Unicode scalar U+2665
+let sparklingHeart = "\u{1F496}" // 💖, Unicode scalar U+1F496
+// count of the Character values in a string, use the count property of the string’s charactersproperty:
+let unusualMenagerie = "Koala 🐨, Snail 🐌, Penguin 🐧, Dromedary 🐪"
+print("unusualMenagerie has \(unusualMenagerie.characters.count) characters")
+// Prints "unusualMenagerie has 40 characters"
+
+var word = "AzmalTech"
+print("the number of characters in \(word) is \(word.characters.count)")
+// Prints "the number of characters in AzmalTech is 9"
+
+// if and else string
+let string11 = "hellow world."
+let string12 = "hellow world."
+if string11 == string12 {
+print("These two strings are considered equal")
+}else{
+print("they are not equral")
+}
+// Prints "These two strings are considered equal"
