@@ -1,0 +1,14 @@
+// A String Convert to UpperCase
+
+var firstName = "AzmalTech"
+ var firstName2 = firstName.uppercaseString
+ print(firstName2)
+
+
+
+
+// A String Convert to lowerCase
+
+var lastName = "Welcome to AZMALTECH"
+ var lastName2 = lastName.lowercaseString
+ print(lastName2)
