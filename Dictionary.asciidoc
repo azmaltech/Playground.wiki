@@ -1,0 +1,48 @@
+import UIKit
+
+var dic : [String : String]
+ dic = [ "bd": "bangladesh", "cn" : "china", "my" : "malaysia"]
+
+// declare dictionary of Int keys and String values
+var dic2 : [Int : String]
+dic2 = [ 1 : "red", 2 : "green", 3 : "black"]
+
+// accessing dictionary value
+print(dic["bd"])
+
+// change or delete
+dic ["uk"] = "england"
+print(dic)
+dic ["cn"] = "canada"
+print(dic)
+dic.updateValue("America", forKey: "my")
+dic.updateValue("india", forKey: "in")
+print(dic)
+
+dic ["bad"] = nil
+dic.removeValueForKey("bd")
+print(dic)
+print("there are \(dic.count) states to left")
+
+for (shortName, fullName) in dic{
+ print("\(shortName) is short Name of \(fullName)")
+}
+
+/*
+import UIKit
+
+var dic = ["bangladesh":"Bangladesh is a country where the violence is common and has a lot of proverty","coffee":"coffee contain coffein which help to romove pain and refresh the brain","malaysia" : "this is a great country of muslim","abc":"Australia broad custin corporation","china":"the world's second super power country is china"]
+
+dic ["vegitable"] = "Vegitable is a very good for health"
+
+print(dic["bangladesh"]!+dic["malaysia"]!+dic["china"]!)
+
+print(dic["coffee"]!)
+
+//print(dic.sort())
+
+var dic2 = dic.sort{$0.0 < $1.0}
+
+print(dic2)
+
+*/
