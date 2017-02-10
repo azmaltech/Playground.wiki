@@ -1,0 +1,23 @@
+// find maximum and minimum number. also tatal sum
+// function array returns tuple
+func calculateArray(scores: [Int]) -> (min: Int, max: Int, sum: Int) {
+ var min = scores[0]
+ var max = scores[0]
+ var sum = 0
+ 
+ for score in scores {
+ if score > max {
+ max = score
+ } else if score < min {
+ min = score
+ }
+ sum += score
+ }
+ 
+ return (min, max, sum)
+}
+let calculate = calculateArray(scores: [5, 3, 100, 3, 9])
+print(calculate.sum) // call for sum
+print(calculate.0) // call for min
+print(calculate.1) // call for max
+print(calculate.2) // call for sum
