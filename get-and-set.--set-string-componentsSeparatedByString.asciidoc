@@ -1,0 +1,34 @@
+//  try to make it all right
+class Person {
+	// stored properties
+	var firstName : String 
+	var lastName : String
+	
+	// computed Properies
+	var fullName : String {
+		get{
+			return firstName + " " + lastName
+			
+		}
+		set (newName) {
+			
+			// for divide line
+			var nameArray = newName.componentsSeparatedByString(" ")
+			firstName = nameArray[0]
+			lastName = nameArray[1] 
+		}  
+	}
+	
+	//"init" need for class and no need for struck of paramiter value
+	init(first : String, last: String) {
+		self.firstName = first 
+		self.lastName = last
+	} 
+}
+
+var examplePerson = Person(first : "Azmal", last : "Hossain") 
+print(examplePerson.fullName)
+
+examplePerson.fullName = "Nazmul Hassan"
+
+print(examplePerson.fullName)
