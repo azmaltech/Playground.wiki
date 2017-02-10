@@ -1,0 +1,134 @@
+// enumeration of plane seat book
+enum PlaneSeat{
+ case window,middle,aisle,freeSeat
+}
+
+/* var select : PlaneSeat
+select = .aisle */
+var select = PlaneSeat.aisle
+switch select{
+case .window :
+ print("window is in your selection")
+case .middle :
+ print("middle is in your selection")
+case .aisle :
+ print("aisle is in your selection")
+case.freeSeat :
+ print("freeSeat is in your selection")
+default :
+ print("this is invalid")
+ }
+
+// enumeration SAARC Countries tour
+enum State{
+ case afghanistan, bangladesh, bhutan, india, maldives, nepal, pakistan, sriLanka
+}
+var tour = State.nepal
+tour = .nepal // it works except this line
+switch tour{
+case .afghanistan :
+print("in Afghanistan you want to travel")
+case .bangladesh :
+ print("in bangladesh you want to travel")
+case .bhutan :
+ print("in bhutan you want to travel")
+case .india :
+ print("in india you want to travel")
+case .maldives :
+ print("in maldives you want to travel")
+case .nepal :
+ print("in nepal you want to travel")
+case .pakistan :
+ print("in pakistan you want to travel")
+case .sriLanka :
+ print("in sri Lanka you want to travel")
+default :
+ print("it is not included in SAARC country")
+}
+// enumeration with Associated values
+enum Student{
+ case name(String)
+ case mark(Int,Int,Int)
+}
+var studentNameDetail = Student.name("AzmalTech")
+var studentMarkDetail = Student.mark(11, 22, 33)
+switch studentNameDetail{
+case let .mark(markA, markB, markC) :
+ print("the first number is \(markA), second number is \(markB) and third number is \(markC)")
+case let .name(studentName) :
+ print(" \(studentName) is Student Name")
+default :
+ print("nothing")
+ 
+}
+
+// Other way enumeration with Associated values
+
+enum Student2{
+ case name2(String)
+ case mark2(Int,Int,Int)
+}
+var studentNameDetail2 = Student2.name2("AzmalTech")
+var studentMarkDetail2 = Student2.mark2(11, 22, 33)
+switch studentMarkDetail2{
+case .mark2(let markA2, let markB2,let markC2) :
+ print("the first number is \(markA2), second number is \(markB2) and third number is \(markC2)")
+case .name2(let studentName2) :
+ print(" \(studentName2) is Student Name")
+default :
+ print("ther are nothing")
+ 
+}
+
+//Enum with Raw values
+enum Month : Int{
+ case january = 1, february, march, april, may, june, july, august, september, october, november, december
+}
+var monthNumber = Month.september.rawValue
+print(monthNumber)
+
+var findPosition = 15 //change th value to get more fun
+if let gotPosition = Month(rawValue: findPosition){
+ switch gotPosition {
+ case .january :
+ print("too cool")
+ case .february :
+ print("good cool")
+ case .march :
+ print("coming hot")
+ case .april :
+ print("better hot")
+ case .may :
+ print("too hot")
+ case .june :
+ print("warm and rain")
+ case .july :
+ print("good rain")
+ case .august :
+ print("better rain")
+ case .september :
+ print("havy rain")
+ case .october :
+ print("end rain")
+ case .november :
+ print("coming winter")
+ case .december :
+ print("better cool")
+ default :
+ print("sorry. nothing to find")
+ }
+ 
+}else{
+ print("there find nothing")
+}
+
+// Raw String value
+enum Direction : String{
+ case south, north, east, west
+}
+
+var directionValue = Direction.west.rawValue
+print(directionValue)
+
+// Recursive Enumerations
+ //....... more have in apple documentation
